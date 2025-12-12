@@ -1,0 +1,1289 @@
+[] === Monitor run start ===
+[] === Monitor run end ===
+[] === Monitor run start ===
+[] === Monitor run end ===
+0a1
+> m4rz0 (:0)
+[] === Monitor run start ===
+0a1
+> m4rz0 (:0)
+[] === Monitor run end ===
+[2025-12-07 09:01:01] === Monitor run start ===
+[2025-12-07 09:01:02] High CPU processes:\nroot 16772 300 ps
+[2025-12-07 09:02:09] === Monitor run end ===
+[2025-12-07 09:02:11] === Monitor run start ===
+[2025-12-07 09:02:11] New sockets detected:
+[2025-12-07 09:03:08] === Monitor run start ===
+[2025-12-07 09:03:08] High CPU processes:\nroot 17065 400 ps
+[2025-12-07 09:03:18] === Monitor run end ===
+[2025-12-07 09:04:20] === Monitor run start ===
+[2025-12-07 09:04:21] High CPU processes:\nroot 17347 400 ps
+[2025-12-07 09:04:31] === Monitor run end ===
+[2025-12-07 09:07:42] === Monitor run start ===
+[2025-12-07 09:07:42] New sockets detected:
+[2025-12-07 09:11:47] === Monitor run start ===
+[2025-12-07 09:11:49] === Monitor run end ===
+[2025-12-07 09:11:58] === Monitor run start ===
+[2025-12-07 09:11:58] New sockets detected:
+[2025-12-07 09:13:00] === Monitor run start ===
+[2025-12-07 09:13:02] === Monitor run end ===
+[2025-12-07 09:13:06] === Monitor run start ===
+[2025-12-07 09:13:09] === Monitor run end ===
+[2025-12-07 09:13:13] === Monitor run start ===
+[2025-12-07 09:13:16] === Monitor run end ===
+[2025-12-07 09:18:11] === Monitor run start ===
+[2025-12-07 09:18:11] New sockets detected:
+[2025-12-07 09:24:02] === Monitor run start ===
+[2025-12-07 09:24:02] New sockets detected:
+[2025-12-07 09:29:11] === Monitor run start ===
+[2025-12-07 09:29:11] New sockets detected:
+[2025-12-07 09:34:31] === Monitor run start ===
+[2025-12-07 09:34:31] New sockets detected:
+[2025-12-07 09:40:11] === Monitor run start ===
+[2025-12-07 09:40:11] New sockets detected:
+[2025-12-07 09:46:11] === Monitor run start ===
+[2025-12-07 09:46:11] New sockets detected:
+[2025-12-07 09:52:01] === Monitor run start ===
+[2025-12-07 09:52:01] New sockets detected:
+[2025-12-07 09:57:11] === Monitor run start ===
+[2025-12-07 09:57:12] New sockets detected:
+[2025-12-07 10:02:31] === Monitor run start ===
+[2025-12-07 10:02:31] New sockets detected:
+[2025-12-07 10:08:11] === Monitor run start ===
+[2025-12-07 10:08:11] New sockets detected:
+[2025-12-07 10:14:11] === Monitor run start ===
+[2025-12-07 10:14:11] New sockets detected:
+[2025-12-07 10:20:01] === Monitor run start ===
+[2025-12-07 10:20:01] New sockets detected:
+[2025-12-07 10:25:11] === Monitor run start ===
+[2025-12-07 10:25:11] New sockets detected:
+[2025-12-07 10:30:31] === Monitor run start ===
+[2025-12-07 10:30:31] New sockets detected:
+[2025-12-07 10:36:11] === Monitor run start ===
+[2025-12-07 10:36:11] New sockets detected:
+[2025-12-07 10:42:01] === Monitor run start ===
+[2025-12-07 10:42:01] New sockets detected:
+[2025-12-07 10:47:11] === Monitor run start ===
+[2025-12-07 10:47:11] New sockets detected:
+[2025-12-07 10:52:31] === Monitor run start ===
+[2025-12-07 10:52:31] New sockets detected:
+[2025-12-07 10:58:11] === Monitor run start ===
+[2025-12-07 10:58:11] New sockets detected:
+[2025-12-07 11:04:11] === Monitor run start ===
+[2025-12-07 11:04:11] New sockets detected:
+[2025-12-07 11:10:01] === Monitor run start ===
+[2025-12-07 11:10:01] New sockets detected:
+[2025-12-07 11:15:11] === Monitor run start ===
+[2025-12-07 11:15:11] New sockets detected:
+[2025-12-07 11:20:31] === Monitor run start ===
+[2025-12-07 11:20:31] New sockets detected:
+[2025-12-07 11:26:11] === Monitor run start ===
+[2025-12-07 11:26:11] New sockets detected:
+[2025-12-07 11:32:11] === Monitor run start ===
+[2025-12-07 11:32:11] New sockets detected:
+[2025-12-07 11:38:01] === Monitor run start ===
+[2025-12-07 11:38:01] New sockets detected:
+[2025-12-07 11:43:11] === Monitor run start ===
+[2025-12-07 11:43:11] New sockets detected:
+[2025-12-07 11:48:31] === Monitor run start ===
+[2025-12-07 11:48:31] New sockets detected:
+[2025-12-07 11:54:01] === Monitor run start ===
+[2025-12-07 11:54:01] New sockets detected:
+[2025-12-07 11:59:11] === Monitor run start ===
+[2025-12-07 11:59:11] New sockets detected:
+[2025-12-07 12:04:51] === Monitor run start ===
+[2025-12-07 12:04:51] New sockets detected:
+[2025-12-07 12:10:11] === Monitor run start ===
+[2025-12-07 12:10:11] New sockets detected:
+[2025-12-07 12:15:21] === Monitor run start ===
+[2025-12-07 12:15:21] New sockets detected:
+[2025-12-07 12:21:01] === Monitor run start ===
+[2025-12-07 12:21:01] New sockets detected:
+[2025-12-07 12:26:11] === Monitor run start ===
+[2025-12-07 12:26:11] New sockets detected:
+[2025-12-07 12:31:41] === Monitor run start ===
+[2025-12-07 12:31:41] New sockets detected:
+[2025-12-07 12:37:00] === Monitor run start ===
+[2025-12-07 12:37:00] New sockets detected:
+[2025-12-07 12:42:11] === Monitor run start ===
+[2025-12-07 12:42:11] New sockets detected:
+[2025-12-07 12:48:02] === Monitor run start ===
+[2025-12-07 12:48:02] New sockets detected:
+[2025-12-07 12:53:11] === Monitor run start ===
+[2025-12-07 12:53:11] New sockets detected:
+[2025-12-07 12:58:17] === Monitor run start ===
+[2025-12-07 12:58:17] New sockets detected:
+[2025-12-07 13:04:11] === Monitor run start ===
+[2025-12-07 13:04:11] New sockets detected:
+[2025-12-07 13:09:54] === Monitor run start ===
+[2025-12-07 13:09:54] New sockets detected:
+[2025-12-07 13:14:59] === Monitor run start ===
+[2025-12-07 13:15:00] New sockets detected:
+[2025-12-07 13:20:11] === Monitor run start ===
+[2025-12-07 13:20:11] New sockets detected:
+[2025-12-07 13:25:21] === Monitor run start ===
+[2025-12-07 13:25:21] New sockets detected:
+[2025-12-07 13:30:55] === Monitor run start ===
+[2025-12-07 13:30:55] New sockets detected:
+[2025-12-07 13:36:11] === Monitor run start ===
+[2025-12-07 13:36:11] New sockets detected:
+[2025-12-07 13:41:41] === Monitor run start ===
+[2025-12-07 13:41:41] New sockets detected:
+[2025-12-07 13:47:11] === Monitor run start ===
+[2025-12-07 13:47:11] New sockets detected:
+[2025-12-07 13:53:11] === Monitor run start ===
+[2025-12-07 13:53:11] New sockets detected:
+[2025-12-07 13:58:17] === Monitor run start ===
+[2025-12-07 13:58:17] New sockets detected:
+[2025-12-07 14:03:51] === Monitor run start ===
+[2025-12-07 14:03:51] New sockets detected:
+[2025-12-07 14:09:01] === Monitor run start ===
+[2025-12-07 14:09:01] New sockets detected:
+[2025-12-07 14:14:11] === Monitor run start ===
+[2025-12-07 14:14:11] New sockets detected:
+[2025-12-07 14:20:11] === Monitor run start ===
+[2025-12-07 14:20:11] New sockets detected:
+[2025-12-07 14:26:01] === Monitor run start ===
+[2025-12-07 14:26:01] New sockets detected:
+[2025-12-07 14:31:01] === Monitor run start ===
+[2025-12-07 14:31:02] New sockets detected:
+[2025-12-07 14:36:11] === Monitor run start ===
+[2025-12-07 14:36:11] New sockets detected:
+[2025-12-07 14:41:35] === Monitor run start ===
+[2025-12-07 14:41:35] New sockets detected:
+[2025-12-07 14:47:01] === Monitor run start ===
+[2025-12-07 14:47:01] New sockets detected:
+[2025-12-07 14:52:11] === Monitor run start ===
+[2025-12-07 14:52:11] New sockets detected:
+[2025-12-07 14:57:31] === Monitor run start ===
+[2025-12-07 14:57:31] New sockets detected:
+[2025-12-07 15:03:11] === Monitor run start ===
+[2025-12-07 15:03:11] New sockets detected:
+[2025-12-07 15:09:01] === Monitor run start ===
+[2025-12-07 15:09:01] New sockets detected:
+[2025-12-07 15:14:11] === Monitor run start ===
+[2025-12-07 15:14:11] New sockets detected:
+[2025-12-07 15:19:41] === Monitor run start ===
+[2025-12-07 15:19:41] New sockets detected:
+[2025-12-07 15:25:01] === Monitor run start ===
+[2025-12-07 15:25:01] New sockets detected:
+[2025-12-07 15:30:11] === Monitor run start ===
+[2025-12-07 15:30:11] New sockets detected:
+[2025-12-07 15:35:48] === Monitor run start ===
+[2025-12-07 15:35:49] New sockets detected:
+[2025-12-07 15:41:11] === Monitor run start ===
+[2025-12-07 15:41:11] New sockets detected:
+[2025-12-07 15:46:31] === Monitor run start ===
+[2025-12-07 15:46:31] New sockets detected:
+[2025-12-07 15:52:11] === Monitor run start ===
+[2025-12-07 15:52:11] New sockets detected:
+[2025-12-08 00:40:39] === Monitor run start ===
+[2025-12-08 00:40:39] New sockets detected:
+[2025-12-08 00:46:10] === Monitor run start ===
+[2025-12-08 00:46:10] New sockets detected:
+[2025-12-08 00:51:17] === Monitor run start ===
+[2025-12-08 00:51:17] New sockets detected:
+[2025-12-08 00:56:38] === Monitor run start ===
+[2025-12-08 00:59:15] === Monitor run end ===
+[2025-12-08 01:01:58] === Monitor run start ===
+[2025-12-08 01:01:59] New sockets detected:
+[2025-12-08 01:07:30] === Monitor run start ===
+[2025-12-08 01:07:30] New sockets detected:
+[2025-12-08 01:12:38] === Monitor run start ===
+[2025-12-08 01:12:39] New sockets detected:
+[2025-12-08 01:17:38] === Monitor run start ===
+[2025-12-08 01:17:39] New sockets detected:
+[2025-12-08 01:22:59] === Monitor run start ===
+[2025-12-08 01:22:59] New sockets detected:
+[2025-12-08 01:28:22] === Monitor run start ===
+[2025-12-08 01:28:22] New sockets detected:
+[2025-12-08 01:33:28] === Monitor run start ===
+[2025-12-08 01:33:29] New sockets detected:
+[2025-12-08 01:38:38] === Monitor run start ===
+[2025-12-08 01:38:39] New sockets detected:
+[2025-12-08 01:43:59] === Monitor run start ===
+[2025-12-08 01:43:59] New sockets detected:
+[2025-12-08 01:49:39] === Monitor run start ===
+[2025-12-08 01:49:39] New sockets detected:
+[2025-12-08 01:55:39] === Monitor run start ===
+[2025-12-08 01:55:39] New sockets detected:
+[2025-12-08 02:01:28] === Monitor run start ===
+[2025-12-08 02:01:29] New sockets detected:
+[2025-12-08 02:06:38] === Monitor run start ===
+[2025-12-08 02:06:39] New sockets detected:
+[2025-12-08 02:11:59] === Monitor run start ===
+[2025-12-08 02:11:59] New sockets detected:
+[2025-12-08 02:17:39] === Monitor run start ===
+[2025-12-08 02:17:39] New sockets detected:
+[2025-12-08 02:23:39] === Monitor run start ===
+[2025-12-08 02:23:39] New sockets detected:
+[2025-12-08 02:29:29] === Monitor run start ===
+[2025-12-08 02:29:29] New sockets detected:
+[2025-12-08 02:34:39] === Monitor run start ===
+[2025-12-08 02:34:39] New sockets detected:
+[2025-12-08 02:39:59] === Monitor run start ===
+[2025-12-08 02:39:59] New sockets detected:
+[2025-12-08 02:45:39] === Monitor run start ===
+[2025-12-08 02:45:39] New sockets detected:
+[2025-12-08 02:51:18] === Monitor run start ===
+[2025-12-08 02:51:19] New sockets detected:
+[2025-12-08 02:56:38] === Monitor run start ===
+[2025-12-08 02:56:39] New sockets detected:
+[2025-12-08 03:01:58] === Monitor run start ===
+[2025-12-08 03:01:59] New sockets detected:
+[2025-12-08 03:07:38] === Monitor run start ===
+[2025-12-08 03:07:39] New sockets detected:
+[2025-12-08 03:13:28] === Monitor run start ===
+[2025-12-08 03:13:29] New sockets detected:
+[2025-12-08 03:18:39] === Monitor run start ===
+[2025-12-08 03:18:39] New sockets detected:
+[2025-12-08 03:24:08] === Monitor run start ===
+[2025-12-08 03:24:09] New sockets detected:
+[2025-12-08 03:29:39] === Monitor run start ===
+[2025-12-08 03:29:39] New sockets detected:
+[2025-12-08 03:35:38] === Monitor run start ===
+[2025-12-08 03:35:39] New sockets detected:
+[2025-12-08 03:41:39] === Monitor run start ===
+[2025-12-08 03:41:39] New sockets detected:
+[2025-12-08 03:47:28] === Monitor run start ===
+[2025-12-08 03:47:29] New sockets detected:
+[2025-12-08 03:52:38] === Monitor run start ===
+[2025-12-08 03:52:39] New sockets detected:
+[2025-12-08 03:57:59] === Monitor run start ===
+[2025-12-08 03:57:59] New sockets detected:
+[2025-12-08 04:03:38] === Monitor run start ===
+[2025-12-08 04:03:39] New sockets detected:
+[2025-12-08 04:09:01] === Monitor run start ===
+[2025-12-08 04:09:01] New sockets detected:
+[2025-12-08 04:14:18] === Monitor run start ===
+[2025-12-08 04:14:19] New sockets detected:
+[2025-12-08 04:19:39] === Monitor run start ===
+[2025-12-08 04:19:39] New sockets detected:
+[2025-12-08 04:24:48] === Monitor run start ===
+[2025-12-08 04:24:49] New sockets detected:
+[2025-12-08 04:30:18] === Monitor run start ===
+[2025-12-08 04:30:19] New sockets detected:
+[2025-12-08 04:35:39] === Monitor run start ===
+[2025-12-08 04:35:39] New sockets detected:
+[2025-12-08 04:40:59] === Monitor run start ===
+[2025-12-08 04:40:59] New sockets detected:
+[2025-12-08 04:46:39] === Monitor run start ===
+[2025-12-08 04:46:39] New sockets detected:
+[2025-12-08 04:52:38] === Monitor run start ===
+[2025-12-08 04:52:39] New sockets detected:
+[2025-12-08 04:58:28] === Monitor run start ===
+[2025-12-08 04:58:29] New sockets detected:
+[2025-12-08 05:03:38] === Monitor run start ===
+[2025-12-08 05:03:39] New sockets detected:
+[2025-12-08 05:08:58] === Monitor run start ===
+[2025-12-08 05:08:59] New sockets detected:
+[2025-12-08 05:14:38] === Monitor run start ===
+[2025-12-08 05:14:39] New sockets detected:
+[2025-12-08 05:20:39] === Monitor run start ===
+[2025-12-08 05:20:39] New sockets detected:
+[2025-12-08 05:26:29] === Monitor run start ===
+[2025-12-08 05:26:29] New sockets detected:
+[2025-12-08 13:43:33] === Monitor run start ===
+[2025-12-08 13:43:33] New sockets detected:
+[2025-12-08 13:48:37] === Monitor run start ===
+[2025-12-08 13:48:37] New sockets detected:
+[2025-12-08 13:53:38] === Monitor run start ===
+[2025-12-08 13:53:39] New sockets detected:
+[2025-12-08 13:59:29] === Monitor run start ===
+[2025-12-08 13:59:29] New sockets detected:
+[2025-12-08 14:04:37] === Monitor run start ===
+[2025-12-08 14:04:37] New sockets detected:
+[2025-12-08 14:09:59] === Monitor run start ===
+[2025-12-08 14:09:59] New sockets detected:
+[2025-12-08 14:15:00] === Monitor run start ===
+[2025-12-08 14:15:00] New sockets detected:
+[2025-12-08 14:20:29] === Monitor run start ===
+[2025-12-08 14:20:29] New sockets detected:
+[2025-12-08 14:25:38] === Monitor run start ===
+[2025-12-08 14:25:38] New sockets detected:
+[2025-12-08 14:30:59] === Monitor run start ===
+[2025-12-08 14:30:59] New sockets detected:
+[2025-12-08 14:36:38] === Monitor run start ===
+[2025-12-08 14:36:38] New sockets detected:
+[2025-12-08 14:42:18] === Monitor run start ===
+[2025-12-08 14:42:18] New sockets detected:
+[2025-12-08 14:47:19] === Monitor run start ===
+[2025-12-08 14:47:19] New sockets detected:
+[2025-12-08 14:52:38] === Monitor run start ===
+[2025-12-08 14:52:38] New sockets detected:
+[2025-12-08 14:57:49] === Monitor run start ===
+[2025-12-08 14:57:49] New sockets detected:
+[2025-12-08 15:03:38] === Monitor run start ===
+[2025-12-08 15:03:38] New sockets detected:
+[2025-12-08 15:08:48] === Monitor run start ===
+[2025-12-08 15:08:48] New sockets detected:
+[2025-12-08 15:14:09] === Monitor run start ===
+[2025-12-08 15:14:09] New sockets detected:
+[2025-12-08 15:19:38] === Monitor run start ===
+[2025-12-08 15:19:38] New sockets detected:
+[2025-12-08 15:24:39] === Monitor run start ===
+[2025-12-08 15:24:39] New sockets detected:
+[2025-12-08 15:30:18] === Monitor run start ===
+[2025-12-08 15:30:18] New sockets detected:
+[2025-12-08 15:35:38] === Monitor run start ===
+[2025-12-08 15:35:38] New sockets detected:
+[2025-12-08 15:40:59] === Monitor run start ===
+[2025-12-08 15:40:59] New sockets detected:
+[2025-12-08 15:46:13] === Monitor run start ===
+[2025-12-08 15:46:13] New sockets detected:
+[2025-12-08 15:51:29] === Monitor run start ===
+[2025-12-08 15:51:29] New sockets detected:
+[2025-12-08 15:56:34] === Monitor run start ===
+[2025-12-08 15:56:34] New sockets detected:
+[2025-12-08 16:01:38] === Monitor run start ===
+[2025-12-08 16:01:38] New sockets detected:
+[2025-12-08 16:06:39] === Monitor run start ===
+[2025-12-08 16:06:39] New sockets detected:
+[2025-12-08 16:12:17] === Monitor run start ===
+[2025-12-08 16:12:17] New sockets detected:
+[2025-12-08 16:17:38] === Monitor run start ===
+[2025-12-08 16:17:38] New sockets detected:
+[2025-12-08 16:22:59] === Monitor run start ===
+[2025-12-08 16:22:59] New sockets detected:
+[2025-12-08 16:28:16] === Monitor run start ===
+[2025-12-08 16:28:16] New sockets detected:
+[2025-12-08 16:33:19] === Monitor run start ===
+[2025-12-08 16:33:19] New sockets detected:
+[2025-12-08 16:38:38] === Monitor run start ===
+[2025-12-08 16:38:38] New sockets detected:
+[2025-12-08 16:43:49] === Monitor run start ===
+[2025-12-08 16:43:49] New sockets detected:
+[2025-12-08 16:49:37] === Monitor run start ===
+[2025-12-08 16:49:38] New sockets detected:
+[2025-12-08 16:54:38] === Monitor run start ===
+[2025-12-08 16:54:38] New sockets detected:
+[2025-12-08 17:00:02] === Monitor run start ===
+[2025-12-08 17:00:02] New sockets detected:
+[2025-12-08 17:05:38] === Monitor run start ===
+[2025-12-08 17:05:38] New sockets detected:
+[2025-12-08 17:10:39] === Monitor run start ===
+[2025-12-08 17:10:39] New sockets detected:
+[2025-12-08 17:16:17] === Monitor run start ===
+[2025-12-08 17:16:17] New sockets detected:
+[2025-12-08 17:21:33] === Monitor run start ===
+[2025-12-08 17:21:33] New sockets detected:
+[2025-12-08 17:26:38] === Monitor run start ===
+[2025-12-08 17:26:38] New sockets detected:
+[2025-12-08 17:31:39] === Monitor run start ===
+[2025-12-08 17:31:39] New sockets detected:
+[2025-12-08 17:37:29] === Monitor run start ===
+[2025-12-08 17:37:29] New sockets detected:
+[2025-12-08 17:42:38] === Monitor run start ===
+[2025-12-08 17:42:38] New sockets detected:
+[2025-12-08 17:47:59] === Monitor run start ===
+[2025-12-08 17:47:59] New sockets detected:
+[2025-12-08 17:53:38] === Monitor run start ===
+[2025-12-08 17:53:38] New sockets detected:
+[2025-12-08 17:59:38] === Monitor run start ===
+[2025-12-08 17:59:38] New sockets detected:
+[2025-12-08 18:05:29] === Monitor run start ===
+[2025-12-08 18:05:29] New sockets detected:
+[2025-12-08 18:10:38] === Monitor run start ===
+[2025-12-08 18:10:38] New sockets detected:
+[2025-12-08 18:15:59] === Monitor run start ===
+[2025-12-08 18:15:59] New sockets detected:
+[2025-12-08 18:21:38] === Monitor run start ===
+[2025-12-08 18:21:38] New sockets detected:
+[2025-12-08 18:27:18] === Monitor run start ===
+[2025-12-08 18:27:18] New sockets detected:
+[2025-12-08 18:32:19] === Monitor run start ===
+[2025-12-08 18:32:19] New sockets detected:
+[2025-12-08 18:37:38] === Monitor run start ===
+[2025-12-08 18:37:38] New sockets detected:
+[2025-12-08 18:42:49] === Monitor run start ===
+[2025-12-08 18:42:49] New sockets detected:
+[2025-12-08 18:48:38] === Monitor run start ===
+[2025-12-08 18:48:38] New sockets detected:
+[2025-12-08 18:54:18] === Monitor run start ===
+[2025-12-08 18:54:18] New sockets detected:
+[2025-12-08 18:59:38] === Monitor run start ===
+[2025-12-08 18:59:38] New sockets detected:
+[2025-12-08 19:04:59] === Monitor run start ===
+[2025-12-08 19:04:59] New sockets detected:
+[2025-12-08 19:10:38] === Monitor run start ===
+[2025-12-08 19:10:38] New sockets detected:
+[2025-12-08 19:16:38] === Monitor run start ===
+[2025-12-08 19:16:38] New sockets detected:
+[2025-12-08 19:22:29] === Monitor run start ===
+[2025-12-08 19:22:29] New sockets detected:
+[2025-12-08 19:27:38] === Monitor run start ===
+[2025-12-08 19:27:38] New sockets detected:
+[2025-12-08 19:32:59] === Monitor run start ===
+[2025-12-08 19:32:59] New sockets detected:
+[2025-12-08 19:38:38] === Monitor run start ===
+[2025-12-08 19:38:38] New sockets detected:
+[2025-12-08 19:44:38] === Monitor run start ===
+[2025-12-08 19:44:38] New sockets detected:
+[2025-12-08 19:50:22] === Monitor run start ===
+[2025-12-08 19:50:22] New sockets detected:
+[2025-12-08 19:55:38] === Monitor run start ===
+[2025-12-08 19:55:38] New sockets detected:
+[2025-12-08 20:00:55] === Monitor run start ===
+[2025-12-08 20:00:55] New sockets detected:
+[2025-12-08 20:05:57] === Monitor run start ===
+[2025-12-08 20:05:57] New sockets detected:
+[2025-12-08 20:11:29] === Monitor run start ===
+[2025-12-08 20:11:29] New sockets detected:
+[2025-12-08 20:16:38] === Monitor run start ===
+[2025-12-08 20:16:38] New sockets detected:
+[2025-12-08 20:21:40] === Monitor run start ===
+[2025-12-08 20:21:40] New sockets detected:
+[2025-12-08 22:01:52] === Monitor run start ===
+[2025-12-08 22:01:52] New sockets detected:
+[2025-12-08 22:06:58] === Monitor run start ===
+[2025-12-08 22:06:58] New sockets detected:
+[2025-12-08 22:12:18] === Monitor run start ===
+[2025-12-08 22:12:18] New sockets detected:
+[2025-12-08 22:17:28] === Monitor run start ===
+[2025-12-08 22:17:28] New sockets detected:
+[2025-12-08 22:23:18] === Monitor run start ===
+[2025-12-08 22:23:18] New sockets detected:
+[2025-12-08 22:29:08] === Monitor run start ===
+[2025-12-08 22:29:08] New sockets detected:
+[2025-12-08 22:34:09] === Monitor run start ===
+[2025-12-08 22:34:09] New sockets detected:
+[2025-12-08 22:39:18] === Monitor run start ===
+[2025-12-08 22:39:18] New sockets detected:
+[2025-12-08 22:45:18] === Monitor run start ===
+[2025-12-08 22:45:18] New sockets detected:
+[2025-12-08 22:51:18] === Monitor run start ===
+[2025-12-08 22:51:18] New sockets detected:
+[2025-12-08 22:57:08] === Monitor run start ===
+[2025-12-08 22:57:08] New sockets detected:
+[2025-12-08 23:02:18] === Monitor run start ===
+[2025-12-08 23:02:18] New sockets detected:
+[2025-12-08 23:07:29] === Monitor run start ===
+[2025-12-08 23:07:29] New sockets detected:
+[2025-12-08 23:09:30] === Monitor run start ===
+[2025-12-08 23:09:30] New sockets detected:
+[2025-12-08 23:14:36] === Monitor run start ===
+[2025-12-08 23:14:36] New sockets detected:
+[2025-12-08 23:20:18] === Monitor run start ===
+[2025-12-08 23:20:18] New sockets detected:
+[2025-12-08 23:26:08] === Monitor run start ===
+[2025-12-08 23:26:08] New sockets detected:
+[2025-12-08 23:31:18] === Monitor run start ===
+[2025-12-08 23:31:18] New sockets detected:
+[2025-12-08 23:36:38] === Monitor run start ===
+[2025-12-08 23:36:38] New sockets detected:
+[2025-12-08 23:42:01] === Monitor run start ===
+[2025-12-08 23:42:01] New sockets detected:
+[2025-12-08 23:47:02] === Monitor run start ===
+[2025-12-08 23:47:02] New sockets detected:
+[2025-12-08 23:52:18] === Monitor run start ===
+[2025-12-08 23:52:18] New sockets detected:
+[2025-12-08 23:57:38] === Monitor run start ===
+[2025-12-08 23:57:38] New sockets detected:
+[2025-12-09 00:03:01] === Monitor run start ===
+[2025-12-09 00:03:01] New sockets detected:
+[2025-12-09 00:08:02] === Monitor run start ===
+[2025-12-09 00:08:02] New sockets detected:
+[2025-12-09 00:13:07] === Monitor run start ===
+[2025-12-09 00:13:07] New sockets detected:
+[2025-12-09 00:18:18] === Monitor run start ===
+[2025-12-09 00:18:18] New sockets detected:
+[2025-12-09 00:24:01] === Monitor run start ===
+[2025-12-09 00:24:01] New sockets detected:
+[2025-12-09 00:29:01] === Monitor run start ===
+[2025-12-09 00:29:01] New sockets detected:
+[2025-12-09 00:34:02] === Monitor run start ===
+[2025-12-09 00:34:02] New sockets detected:
+[2025-12-09 00:39:02] === Monitor run start ===
+[2025-12-09 00:39:02] New sockets detected:
+[2025-12-09 00:44:18] === Monitor run start ===
+[2025-12-09 00:44:18] New sockets detected:
+[2025-12-09 00:50:01] === Monitor run start ===
+[2025-12-09 00:50:01] New sockets detected:
+[2025-12-09 00:55:02] === Monitor run start ===
+[2025-12-09 00:55:02] New sockets detected:
+[2025-12-09 03:36:34] === Monitor run start ===
+[2025-12-09 03:36:34] New sockets detected:
+[2025-12-09 03:42:01] === Monitor run start ===
+[2025-12-09 03:42:01] New sockets detected:
+[2025-12-09 03:47:01] === Monitor run start ===
+[2025-12-09 03:47:01] New sockets detected:
+[2025-12-09 03:52:01] === Monitor run start ===
+[2025-12-09 03:52:01] New sockets detected:
+[2025-12-09 03:57:01] === Monitor run start ===
+[2025-12-09 03:57:01] New sockets detected:
+[2025-12-09 04:02:01] === Monitor run start ===
+[2025-12-09 04:02:01] New sockets detected:
+[2025-12-09 04:07:01] === Monitor run start ===
+[2025-12-09 04:07:02] New sockets detected:
+[2025-12-09 04:12:28] === Monitor run start ===
+[2025-12-09 04:12:28] New sockets detected:
+[2025-12-09 04:17:34] === Monitor run start ===
+[2025-12-09 04:17:34] New sockets detected:
+[2025-12-09 04:22:58] === Monitor run start ===
+[2025-12-09 04:22:58] New sockets detected:
+[2025-12-09 04:28:01] === Monitor run start ===
+[2025-12-09 04:28:01] New sockets detected:
+[2025-12-09 04:33:01] === Monitor run start ===
+[2025-12-09 04:33:01] New sockets detected:
+[2025-12-09 04:38:01] === Monitor run start ===
+[2025-12-09 04:38:02] New sockets detected:
+[2025-12-09 04:43:02] === Monitor run start ===
+[2025-12-09 04:43:02] New sockets detected:
+[2025-12-09 04:48:17] === Monitor run start ===
+[2025-12-09 04:48:17] New sockets detected:
+[2025-12-09 04:53:34] === Monitor run start ===
+[2025-12-09 04:53:34] New sockets detected:
+[2025-12-09 04:58:58] === Monitor run start ===
+[2025-12-09 04:58:58] New sockets detected:
+[2025-12-09 05:04:01] === Monitor run start ===
+[2025-12-09 05:04:02] New sockets detected:
+[2025-12-09 05:09:02] === Monitor run start ===
+[2025-12-09 05:09:02] New sockets detected:
+[2025-12-09 05:14:08] === Monitor run start ===
+[2025-12-09 05:14:08] New sockets detected:
+[2025-12-09 05:19:23] === Monitor run start ===
+[2025-12-09 05:19:23] New sockets detected:
+[2025-12-09 05:24:34] === Monitor run start ===
+[2025-12-09 05:24:34] New sockets detected:
+[2025-12-09 05:30:01] === Monitor run start ===
+[2025-12-09 05:30:01] New sockets detected:
+[2025-12-09 05:35:01] === Monitor run start ===
+[2025-12-09 05:35:01] New sockets detected:
+[2025-12-09 05:40:01] === Monitor run start ===
+[2025-12-09 05:40:01] New sockets detected:
+[2025-12-09 05:45:01] === Monitor run start ===
+[2025-12-09 05:45:01] New sockets detected:
+[2025-12-09 05:50:18] === Monitor run start ===
+[2025-12-09 05:50:18] New sockets detected:
+[2025-12-09 05:55:34] === Monitor run start ===
+[2025-12-09 05:55:34] New sockets detected:
+[2025-12-09 06:00:34] === Monitor run start ===
+[2025-12-09 06:00:34] New sockets detected:
+[2025-12-09 06:06:01] === Monitor run start ===
+[2025-12-09 06:06:01] New sockets detected:
+[2025-12-09 06:11:01] === Monitor run start ===
+[2025-12-09 06:11:01] New sockets detected:
+[2025-12-09 06:16:02] === Monitor run start ===
+[2025-12-09 06:16:02] New sockets detected:
+[2025-12-09 06:21:02] === Monitor run start ===
+[2025-12-09 06:21:02] New sockets detected:
+[2025-12-09 06:26:28] === Monitor run start ===
+[2025-12-09 06:26:28] New sockets detected:
+[2025-12-09 06:31:34] === Monitor run start ===
+[2025-12-09 06:31:34] New sockets detected:
+[2025-12-09 06:36:58] === Monitor run start ===
+[2025-12-09 06:36:58] New sockets detected:
+[2025-12-09 06:42:01] === Monitor run start ===
+[2025-12-09 06:42:01] New sockets detected:
+[2025-12-09 06:47:01] === Monitor run start ===
+[2025-12-09 06:47:01] New sockets detected:
+[2025-12-09 06:52:01] === Monitor run start ===
+[2025-12-09 06:52:01] New sockets detected:
+[2025-12-09 06:57:01] === Monitor run start ===
+[2025-12-09 06:57:01] New sockets detected:
+[2025-12-09 07:02:01] === Monitor run start ===
+[2025-12-09 07:02:01] New sockets detected:
+[2025-12-09 07:07:02] === Monitor run start ===
+[2025-12-09 07:07:02] New sockets detected:
+[2025-12-09 07:12:02] === Monitor run start ===
+[2025-12-09 07:12:02] New sockets detected:
+[2025-12-09 07:19:25] === Monitor run start ===
+[2025-12-09 07:19:26] New sockets detected:
+[2025-12-09 07:24:51] === Monitor run start ===
+[2025-12-09 07:24:51] New sockets detected:
+[2025-12-09 07:30:01] === Monitor run start ===
+[2025-12-09 07:30:01] New sockets detected:
+[2025-12-09 07:35:01] === Monitor run start ===
+[2025-12-09 07:35:01] New sockets detected:
+[2025-12-09 07:40:01] === Monitor run start ===
+[2025-12-09 07:40:01] New sockets detected:
+[2025-12-09 07:45:01] === Monitor run start ===
+[2025-12-09 07:45:01] New sockets detected:
+[2025-12-09 07:50:31] === Monitor run start ===
+[2025-12-09 07:50:31] New sockets detected:
+[2025-12-09 07:55:51] === Monitor run start ===
+[2025-12-09 07:55:51] New sockets detected:
+[2025-12-09 08:01:01] === Monitor run start ===
+[2025-12-09 08:01:01] New sockets detected:
+[2025-12-09 08:06:01] === Monitor run start ===
+[2025-12-09 08:06:01] New sockets detected:
+[2025-12-09 08:11:01] === Monitor run start ===
+[2025-12-09 08:11:01] New sockets detected:
+[2025-12-09 08:16:02] === Monitor run start ===
+[2025-12-09 08:16:02] New sockets detected:
+[2025-12-09 08:21:51] === Monitor run start ===
+[2025-12-09 08:21:51] New sockets detected:
+[2025-12-09 08:27:01] === Monitor run start ===
+[2025-12-09 08:27:01] New sockets detected:
+[2025-12-09 08:32:01] === Monitor run start ===
+[2025-12-09 08:32:01] New sockets detected:
+[2025-12-09 08:37:51] === Monitor run start ===
+[2025-12-09 08:37:51] New sockets detected:
+[2025-12-09 08:43:01] === Monitor run start ===
+[2025-12-09 08:43:01] New sockets detected:
+[2025-12-09 08:48:01] === Monitor run start ===
+[2025-12-09 08:48:01] New sockets detected:
+[2025-12-09 08:53:02] === Monitor run start ===
+[2025-12-09 08:53:02] New sockets detected:
+[2025-12-09 08:58:02] === Monitor run start ===
+[2025-12-09 08:58:02] New sockets detected:
+[2025-12-09 09:03:51] === Monitor run start ===
+[2025-12-09 09:03:51] New sockets detected:
+[2025-12-09 09:09:01] === Monitor run start ===
+[2025-12-09 09:09:01] New sockets detected:
+[2025-12-09 09:14:01] === Monitor run start ===
+[2025-12-09 09:14:02] New sockets detected:
+[2025-12-09 16:04:24] === Monitor run start ===
+[2025-12-09 16:04:24] New sockets detected:
+[2025-12-09 16:09:30] === Monitor run start ===
+[2025-12-09 16:09:30] New sockets detected:
+[2025-12-09 16:15:01] === Monitor run start ===
+[2025-12-09 16:15:02] New sockets detected:
+[2025-12-09 16:20:20] === Monitor run start ===
+[2025-12-09 16:20:20] New sockets detected:
+[2025-12-09 16:25:23] === Monitor run start ===
+[2025-12-09 16:25:23] New sockets detected:
+[2025-12-09 16:30:30] === Monitor run start ===
+[2025-12-09 16:30:30] New sockets detected:
+[2025-12-09 16:35:46] === Monitor run start ===
+[2025-12-09 16:35:46] New sockets detected:
+[2025-12-09 16:41:00] === Monitor run start ===
+[2025-12-09 16:41:00] New sockets detected:
+[2025-12-09 16:46:01] === Monitor run start ===
+[2025-12-09 16:46:01] New sockets detected:
+[2025-12-09 16:51:01] === Monitor run start ===
+[2025-12-09 16:51:01] New sockets detected:
+[2025-12-09 16:56:01] === Monitor run start ===
+[2025-12-09 16:56:01] New sockets detected:
+[2025-12-09 17:01:01] === Monitor run start ===
+[2025-12-09 17:01:02] New sockets detected:
+[2025-12-09 17:06:20] === Monitor run start ===
+[2025-12-09 17:06:20] New sockets detected:
+[2025-12-09 17:12:01] === Monitor run start ===
+[2025-12-09 17:12:01] New sockets detected:
+[2025-12-09 17:17:01] === Monitor run start ===
+[2025-12-09 17:17:01] New sockets detected:
+[2025-12-09 17:22:01] === Monitor run start ===
+[2025-12-09 17:22:01] New sockets detected:
+[2025-12-09 17:27:01] === Monitor run start ===
+[2025-12-09 17:27:01] New sockets detected:
+[2025-12-09 17:32:01] === Monitor run start ===
+[2025-12-09 17:32:02] New sockets detected:
+[2025-12-09 17:37:02] === Monitor run start ===
+[2025-12-09 17:37:02] New sockets detected:
+[2025-12-09 17:42:20] === Monitor run start ===
+[2025-12-09 17:42:20] New sockets detected:
+[2025-12-09 17:47:30] === Monitor run start ===
+[2025-12-09 17:47:30] New sockets detected:
+[2025-12-09 17:53:01] === Monitor run start ===
+[2025-12-09 17:53:01] New sockets detected:
+[2025-12-09 17:58:02] === Monitor run start ===
+[2025-12-09 17:58:02] New sockets detected:
+[2025-12-09 18:03:02] === Monitor run start ===
+[2025-12-09 18:03:02] New sockets detected:
+[2025-12-09 18:08:20] === Monitor run start ===
+[2025-12-09 18:08:20] New sockets detected:
+[2025-12-09 18:14:02] === Monitor run start ===
+[2025-12-09 18:14:02] New sockets detected:
+[2025-12-09 18:19:20] === Monitor run start ===
+[2025-12-09 18:19:20] New sockets detected:
+[2025-12-09 18:24:50] === Monitor run start ===
+[2025-12-09 18:24:50] New sockets detected:
+[2025-12-09 18:30:01] === Monitor run start ===
+[2025-12-09 18:30:01] New sockets detected:
+[2025-12-09 18:35:01] === Monitor run start ===
+[2025-12-09 18:35:01] New sockets detected:
+[2025-12-09 18:40:01] === Monitor run start ===
+[2025-12-09 18:40:01] New sockets detected:
+[2025-12-09 18:45:01] === Monitor run start ===
+[2025-12-09 18:45:01] New sockets detected:
+[2025-12-09 18:50:01] === Monitor run start ===
+[2025-12-09 18:50:01] New sockets detected:
+[2025-12-09 18:55:01] === Monitor run start ===
+[2025-12-09 18:55:01] New sockets detected:
+[2025-12-09 19:00:01] === Monitor run start ===
+[2025-12-09 19:00:01] New sockets detected:
+[2025-12-09 21:17:30] === Monitor run start ===
+[2025-12-09 21:17:30] New sockets detected:
+[2025-12-09 21:22:43] === Monitor run start ===
+[2025-12-09 21:22:43] New sockets detected:
+[2025-12-09 21:28:00] === Monitor run start ===
+[2025-12-09 21:28:00] New sockets detected:
+[2025-12-09 21:33:01] === Monitor run start ===
+[2025-12-09 21:33:01] New sockets detected:
+[2025-12-09 21:38:01] === Monitor run start ===
+[2025-12-09 21:38:01] New sockets detected:
+[2025-12-09 21:43:01] === Monitor run start ===
+[2025-12-09 21:43:01] New sockets detected:
+[2025-12-09 21:48:01] === Monitor run start ===
+[2025-12-09 21:48:02] New sockets detected:
+[2025-12-09 21:53:41] === Monitor run start ===
+[2025-12-09 21:53:41] New sockets detected:
+[2025-12-09 21:58:44] === Monitor run start ===
+[2025-12-09 21:58:44] New sockets detected:
+[2025-12-09 22:04:01] === Monitor run start ===
+[2025-12-09 22:04:01] New sockets detected:
+[2025-12-09 22:09:01] === Monitor run start ===
+[2025-12-09 22:09:01] New sockets detected:
+[2025-12-09 22:14:02] === Monitor run start ===
+[2025-12-09 22:14:02] New sockets detected:
+[2025-12-09 22:19:02] === Monitor run start ===
+[2025-12-09 22:19:02] New sockets detected:
+[2025-12-09 22:24:04] === Monitor run start ===
+[2025-12-09 22:24:04] New sockets detected:
+[2025-12-09 22:29:34] === Monitor run start ===
+[2025-12-09 22:29:34] New sockets detected:
+[2025-12-09 22:34:44] === Monitor run start ===
+[2025-12-09 22:34:44] New sockets detected:
+[2025-12-09 22:40:01] === Monitor run start ===
+[2025-12-09 22:40:01] New sockets detected:
+[2025-12-09 22:45:01] === Monitor run start ===
+[2025-12-09 22:45:01] New sockets detected:
+[2025-12-09 22:50:01] === Monitor run start ===
+[2025-12-09 22:50:01] New sockets detected:
+[2025-12-09 22:55:31] === Monitor run start ===
+[2025-12-09 22:55:31] New sockets detected:
+[2025-12-09 23:00:44] === Monitor run start ===
+[2025-12-09 23:00:44] New sockets detected:
+[2025-12-09 23:06:01] === Monitor run start ===
+[2025-12-09 23:06:01] New sockets detected:
+[2025-12-09 23:11:01] === Monitor run start ===
+[2025-12-09 23:11:01] New sockets detected:
+[2025-12-09 23:16:02] === Monitor run start ===
+[2025-12-09 23:16:02] New sockets detected:
+[2025-12-09 23:21:11] === Monitor run start ===
+[2025-12-09 23:21:11] New sockets detected:
+[2025-12-09 23:26:44] === Monitor run start ===
+[2025-12-09 23:26:44] New sockets detected:
+[2025-12-09 23:32:01] === Monitor run start ===
+[2025-12-09 23:32:01] New sockets detected:
+[2025-12-09 23:37:01] === Monitor run start ===
+[2025-12-09 23:37:01] New sockets detected:
+[2025-12-09 23:42:11] === Monitor run start ===
+[2025-12-09 23:42:11] New sockets detected:
+[2025-12-09 23:47:44] === Monitor run start ===
+[2025-12-09 23:47:44] New sockets detected:
+[2025-12-09 23:53:01] === Monitor run start ===
+[2025-12-09 23:53:01] New sockets detected:
+[2025-12-09 23:58:01] === Monitor run start ===
+[2025-12-09 23:58:01] New sockets detected:
+[2025-12-10 00:03:01] === Monitor run start ===
+[2025-12-10 00:03:01] New sockets detected:
+[2025-12-10 00:08:01] === Monitor run start ===
+[2025-12-10 00:08:01] New sockets detected:
+[2025-12-10 00:13:01] === Monitor run start ===
+[2025-12-10 00:13:01] New sockets detected:
+[2025-12-10 00:18:02] === Monitor run start ===
+[2025-12-10 00:18:02] New sockets detected:
+[2025-12-10 00:23:02] === Monitor run start ===
+[2025-12-10 00:23:02] New sockets detected:
+[2025-12-10 00:28:02] === Monitor run start ===
+[2025-12-10 00:28:02] New sockets detected:
+[2025-12-10 00:33:05] === Monitor run start ===
+[2025-12-10 00:33:05] New sockets detected:
+[2025-12-10 00:38:24] === Monitor run start ===
+[2025-12-10 00:38:24] New sockets detected:
+[2025-12-10 00:43:44] === Monitor run start ===
+[2025-12-10 00:43:44] New sockets detected:
+[2025-12-10 00:49:02] === Monitor run start ===
+[2025-12-10 00:49:02] New sockets detected:
+[2025-12-10 00:54:02] === Monitor run start ===
+[2025-12-10 00:54:02] New sockets detected:
+[2025-12-10 00:59:44] === Monitor run start ===
+[2025-12-10 00:59:44] New sockets detected:
+[2025-12-10 01:04:51] === Monitor run start ===
+[2025-12-10 01:04:51] New sockets detected:
+[2025-12-10 01:10:01] === Monitor run start ===
+[2025-12-10 01:10:01] New sockets detected:
+[2025-12-10 01:15:01] === Monitor run start ===
+[2025-12-10 01:15:01] New sockets detected:
+[2025-12-10 01:20:44] === Monitor run start ===
+[2025-12-10 01:20:44] New sockets detected:
+[2025-12-10 01:25:51] === Monitor run start ===
+[2025-12-10 01:25:51] New sockets detected:
+[2025-12-10 01:31:01] === Monitor run start ===
+[2025-12-10 01:31:01] New sockets detected:
+[2025-12-10 01:36:01] === Monitor run start ===
+[2025-12-10 01:36:01] New sockets detected:
+[2025-12-10 01:41:01] === Monitor run start ===
+[2025-12-10 01:41:01] New sockets detected:
+[2025-12-10 01:46:01] === Monitor run start ===
+[2025-12-10 01:46:01] New sockets detected:
+[2025-12-10 01:51:02] === Monitor run start ===
+[2025-12-10 01:51:02] New sockets detected:
+[2025-12-10 01:56:11] === Monitor run start ===
+[2025-12-10 01:56:11] New sockets detected:
+[2025-12-10 02:01:44] === Monitor run start ===
+[2025-12-10 02:01:44] New sockets detected:
+[2025-12-10 02:07:01] === Monitor run start ===
+[2025-12-10 02:07:01] New sockets detected:
+[2025-12-10 02:12:01] === Monitor run start ===
+[2025-12-10 02:12:01] New sockets detected:
+[2025-12-10 02:17:11] === Monitor run start ===
+[2025-12-10 02:17:11] New sockets detected:
+[2025-12-10 02:22:44] === Monitor run start ===
+[2025-12-10 02:22:44] New sockets detected:
+[2025-12-10 02:28:02] === Monitor run start ===
+[2025-12-10 02:28:02] New sockets detected:
+[2025-12-10 02:33:02] === Monitor run start ===
+[2025-12-10 02:33:02] New sockets detected:
+[2025-12-10 02:38:11] === Monitor run start ===
+[2025-12-10 02:38:11] New sockets detected:
+[2025-12-10 02:43:44] === Monitor run start ===
+[2025-12-10 02:43:44] New sockets detected:
+[2025-12-10 02:49:01] === Monitor run start ===
+[2025-12-10 02:49:01] New sockets detected:
+[2025-12-10 02:54:01] === Monitor run start ===
+[2025-12-10 02:54:01] New sockets detected:
+[2025-12-10 02:59:01] === Monitor run start ===
+[2025-12-10 02:59:01] New sockets detected:
+[2025-12-10 03:04:01] === Monitor run start ===
+[2025-12-10 03:04:01] New sockets detected:
+[2025-12-10 03:09:02] === Monitor run start ===
+[2025-12-10 03:09:02] New sockets detected:
+[2025-12-10 03:14:21] === Monitor run start ===
+[2025-12-10 03:14:21] New sockets detected:
+[2025-12-10 03:19:44] === Monitor run start ===
+[2025-12-10 03:19:44] New sockets detected:
+[2025-12-10 03:24:51] === Monitor run start ===
+[2025-12-10 03:24:51] New sockets detected:
+[2025-12-10 03:30:01] === Monitor run start ===
+[2025-12-10 03:30:01] New sockets detected:
+[2025-12-10 03:35:02] === Monitor run start ===
+[2025-12-10 03:35:02] New sockets detected:
+[2025-12-10 03:40:10] === Monitor run start ===
+[2025-12-10 03:40:10] New sockets detected:
+[2025-12-10 05:38:28] === Monitor run start ===
+[2025-12-10 05:38:28] New sockets detected:
+[2025-12-10 05:43:41] === Monitor run start ===
+[2025-12-10 05:43:41] New sockets detected:
+[2025-12-10 13:23:51] === Monitor run start ===
+[2025-12-10 13:23:51] New sockets detected:
+[2025-12-10 13:29:01] === Monitor run start ===
+[2025-12-10 13:29:01] New sockets detected:
+[2025-12-10 13:34:01] === Monitor run start ===
+[2025-12-10 13:34:01] New sockets detected:
+[2025-12-10 13:39:11] === Monitor run start ===
+[2025-12-10 13:39:11] New sockets detected:
+[2025-12-10 13:44:25] === Monitor run start ===
+[2025-12-10 13:44:25] New sockets detected:
+[2025-12-10 13:50:01] === Monitor run start ===
+[2025-12-10 13:50:01] New sockets detected:
+[2025-12-10 13:55:01] === Monitor run start ===
+[2025-12-10 13:55:01] New sockets detected:
+[2025-12-10 14:00:01] === Monitor run start ===
+[2025-12-10 14:00:01] New sockets detected:
+[2025-12-10 14:05:01] === Monitor run start ===
+[2025-12-10 14:05:01] New sockets detected:
+[2025-12-10 14:10:11] === Monitor run start ===
+[2025-12-10 14:10:11] New sockets detected:
+[2025-12-10 14:16:01] === Monitor run start ===
+[2025-12-10 14:16:01] New sockets detected:
+[2025-12-10 14:21:01] === Monitor run start ===
+[2025-12-10 14:21:01] New sockets detected:
+[2025-12-10 14:26:01] === Monitor run start ===
+[2025-12-10 14:26:01] New sockets detected:
+[2025-12-10 14:31:01] === Monitor run start ===
+[2025-12-10 14:31:01] New sockets detected:
+[2025-12-10 14:36:02] === Monitor run start ===
+[2025-12-10 14:36:02] New sockets detected:
+[2025-12-10 14:41:09] === Monitor run start ===
+[2025-12-10 14:41:09] New sockets detected:
+[2025-12-10 14:46:11] === Monitor run start ===
+[2025-12-10 14:46:11] New sockets detected:
+[2025-12-10 14:52:00] === Monitor run start ===
+[2025-12-10 14:52:00] New sockets detected:
+[2025-12-10 14:57:01] === Monitor run start ===
+[2025-12-10 14:57:01] New sockets detected:
+[2025-12-10 15:02:01] === Monitor run start ===
+[2025-12-10 15:02:01] New sockets detected:
+[2025-12-10 15:07:01] === Monitor run start ===
+[2025-12-10 15:07:01] New sockets detected:
+[2025-12-10 15:12:01] === Monitor run start ===
+[2025-12-10 15:12:01] New sockets detected:
+[2025-12-10 15:17:01] === Monitor run start ===
+[2025-12-10 15:17:01] New sockets detected:
+[2025-12-10 15:22:02] === Monitor run start ===
+[2025-12-10 15:22:02] New sockets detected:
+[2025-12-10 15:27:02] === Monitor run start ===
+[2025-12-10 15:27:02] New sockets detected:
+[2025-12-10 15:32:11] === Monitor run start ===
+[2025-12-10 15:32:11] New sockets detected:
+[2025-12-10 15:37:51] === Monitor run start ===
+[2025-12-10 15:37:51] New sockets detected:
+[2025-12-10 15:43:01] === Monitor run start ===
+[2025-12-10 15:43:01] New sockets detected:
+[2025-12-10 15:48:01] === Monitor run start ===
+[2025-12-10 15:48:01] New sockets detected:
+[2025-12-10 15:53:11] === Monitor run start ===
+[2025-12-10 15:53:11] New sockets detected:
+[2025-12-10 15:58:51] === Monitor run start ===
+[2025-12-10 15:58:51] New sockets detected:
+[2025-12-10 16:04:01] === Monitor run start ===
+[2025-12-10 16:04:01] New sockets detected:
+[2025-12-10 16:09:01] === Monitor run start ===
+[2025-12-10 16:09:01] New sockets detected:
+[2025-12-10 16:14:02] === Monitor run start ===
+[2025-12-10 16:14:02] New sockets detected:
+[2025-12-10 16:19:11] === Monitor run start ===
+[2025-12-10 16:19:11] New sockets detected:
+[2025-12-10 16:24:31] === Monitor run start ===
+[2025-12-10 16:24:31] New sockets detected:
+[2025-12-10 16:30:01] === Monitor run start ===
+[2025-12-10 16:30:01] New sockets detected:
+[2025-12-10 16:35:01] === Monitor run start ===
+[2025-12-10 16:35:01] New sockets detected:
+[2025-12-10 16:40:11] === Monitor run start ===
+[2025-12-10 16:40:11] New sockets detected:
+[2025-12-10 16:45:31] === Monitor run start ===
+[2025-12-10 16:45:31] New sockets detected:
+[2025-12-10 16:51:01] === Monitor run start ===
+[2025-12-10 16:51:01] New sockets detected:
+[2025-12-10 16:56:01] === Monitor run start ===
+[2025-12-10 16:56:01] New sockets detected:
+[2025-12-10 17:01:02] === Monitor run start ===
+[2025-12-10 17:01:02] New sockets detected:
+[2025-12-10 17:06:02] === Monitor run start ===
+[2025-12-10 17:06:02] New sockets detected:
+[2025-12-10 17:11:11] === Monitor run start ===
+[2025-12-10 17:11:11] New sockets detected:
+[2025-12-10 17:17:01] === Monitor run start ===
+[2025-12-10 17:17:01] New sockets detected:
+[2025-12-10 17:22:01] === Monitor run start ===
+[2025-12-10 17:22:01] New sockets detected:
+[2025-12-10 17:27:01] === Monitor run start ===
+[2025-12-10 17:27:01] New sockets detected:
+[2025-12-10 17:32:11] === Monitor run start ===
+[2025-12-10 17:32:11] New sockets detected:
+[2025-12-10 17:38:01] === Monitor run start ===
+[2025-12-10 17:38:01] New sockets detected:
+[2025-12-10 17:43:02] === Monitor run start ===
+[2025-12-10 17:43:02] New sockets detected:
+[2025-12-10 17:48:02] === Monitor run start ===
+[2025-12-10 17:48:02] New sockets detected:
+[2025-12-10 17:53:11] === Monitor run start ===
+[2025-12-10 17:53:11] New sockets detected:
+[2025-12-10 17:59:01] === Monitor run start ===
+[2025-12-10 17:59:01] New sockets detected:
+[2025-12-10 18:04:01] === Monitor run start ===
+[2025-12-10 18:04:01] New sockets detected:
+[2025-12-10 18:09:01] === Monitor run start ===
+[2025-12-10 18:09:01] New sockets detected:
+[2025-12-10 18:14:01] === Monitor run start ===
+[2025-12-10 18:14:01] New sockets detected:
+[2025-12-10 18:19:01] === Monitor run start ===
+[2025-12-10 18:19:01] New sockets detected:
+[2025-12-10 18:24:01] === Monitor run start ===
+[2025-12-10 18:24:01] New sockets detected:
+[2025-12-10 18:29:01] === Monitor run start ===
+[2025-12-10 18:29:02] New sockets detected:
+[2025-12-10 18:34:02] === Monitor run start ===
+[2025-12-10 18:34:02] New sockets detected:
+[2025-12-10 18:39:02] === Monitor run start ===
+[2025-12-10 18:39:02] New sockets detected:
+[2025-12-10 18:44:11] === Monitor run start ===
+[2025-12-10 18:44:11] New sockets detected:
+[2025-12-10 18:50:01] === Monitor run start ===
+[2025-12-10 18:50:01] New sockets detected:
+[2025-12-10 18:55:02] === Monitor run start ===
+[2025-12-10 18:55:02] New sockets detected:
+[2025-12-10 19:00:11] === Monitor run start ===
+[2025-12-10 19:00:11] New sockets detected:
+[2025-12-10 19:05:31] === Monitor run start ===
+[2025-12-10 19:05:31] New sockets detected:
+[2025-12-10 19:11:01] === Monitor run start ===
+[2025-12-10 19:11:01] New sockets detected:
+[2025-12-10 19:16:01] === Monitor run start ===
+[2025-12-10 19:16:01] New sockets detected:
+[2025-12-10 19:21:02] === Monitor run start ===
+[2025-12-10 19:21:02] New sockets detected:
+[2025-12-10 19:26:02] === Monitor run start ===
+[2025-12-10 19:26:02] New sockets detected:
+[2025-12-10 19:31:11] === Monitor run start ===
+[2025-12-10 19:31:11] New sockets detected:
+[2025-12-10 19:37:01] === Monitor run start ===
+[2025-12-10 19:37:01] New sockets detected:
+[2025-12-10 19:42:01] === Monitor run start ===
+[2025-12-10 19:42:01] New sockets detected:
+[2025-12-10 19:47:01] === Monitor run start ===
+[2025-12-10 19:47:01] New sockets detected:
+[2025-12-10 19:52:11] === Monitor run start ===
+[2025-12-10 19:52:11] New sockets detected:
+[2025-12-10 19:58:01] === Monitor run start ===
+[2025-12-10 19:58:01] New sockets detected:
+[2025-12-11 12:17:54] === Monitor run start ===
+[2025-12-11 12:17:54] New sockets detected:
+[2025-12-11 12:23:01] === Monitor run start ===
+[2025-12-11 12:23:01] New sockets detected:
+[2025-12-11 12:28:02] === Monitor run start ===
+[2025-12-11 12:28:02] New sockets detected:
+[2025-12-11 12:33:02] === Monitor run start ===
+[2025-12-11 12:33:02] New sockets detected:
+[2025-12-11 12:38:03] === Monitor run start ===
+[2025-12-11 12:38:03] New sockets detected:
+[2025-12-11 12:43:08] === Monitor run start ===
+[2025-12-11 12:43:08] New sockets detected:
+[2025-12-11 12:48:08] === Monitor run start ===
+[2025-12-11 12:48:08] New sockets detected:
+[2025-12-11 12:53:43] === Monitor run start ===
+[2025-12-11 12:53:43] New sockets detected:
+[2025-12-11 12:59:02] === Monitor run start ===
+[2025-12-11 12:59:02] New sockets detected:
+[2025-12-11 13:04:02] === Monitor run start ===
+[2025-12-11 13:04:02] New sockets detected:
+[2025-12-11 13:09:02] === Monitor run start ===
+[2025-12-11 13:09:02] New sockets detected:
+[2025-12-11 13:14:03] === Monitor run start ===
+[2025-12-11 13:14:03] New sockets detected:
+[2025-12-11 13:19:43] === Monitor run start ===
+[2025-12-11 13:19:43] New sockets detected:
+[2025-12-11 13:25:01] === Monitor run start ===
+[2025-12-11 13:25:01] New sockets detected:
+[2025-12-11 13:30:01] === Monitor run start ===
+[2025-12-11 13:30:01] New sockets detected:
+[2025-12-11 13:35:03] === Monitor run start ===
+[2025-12-11 13:35:03] New sockets detected:
+[2025-12-11 13:40:33] === Monitor run start ===
+[2025-12-11 13:40:33] New sockets detected:
+[2025-12-11 13:45:39] === Monitor run start ===
+[2025-12-11 13:45:39] New sockets detected:
+[2025-12-11 13:50:58] === Monitor run start ===
+[2025-12-11 13:50:58] New sockets detected:
+[2025-12-11 13:55:58] === Monitor run start ===
+[2025-12-11 13:55:58] New sockets detected:
+[2025-12-11 14:01:01] === Monitor run start ===
+[2025-12-11 14:01:01] New sockets detected:
+[2025-12-11 14:06:01] === Monitor run start ===
+[2025-12-11 14:06:01] New sockets detected:
+[2025-12-11 14:11:02] === Monitor run start ===
+[2025-12-11 14:11:02] New sockets detected:
+[2025-12-11 14:16:02] === Monitor run start ===
+[2025-12-11 14:16:02] New sockets detected:
+[2025-12-11 14:21:03] === Monitor run start ===
+[2025-12-11 14:21:04] New sockets detected:
+[2025-12-11 14:26:43] === Monitor run start ===
+[2025-12-11 14:26:44] New sockets detected:
+[2025-12-11 14:31:44] === Monitor run start ===
+[2025-12-11 14:31:44] New sockets detected:
+[2025-12-11 14:37:01] === Monitor run start ===
+[2025-12-11 14:37:02] New sockets detected:
+[2025-12-11 14:42:02] === Monitor run start ===
+[2025-12-11 14:42:02] New sockets detected:
+[2025-12-11 14:47:03] === Monitor run start ===
+[2025-12-11 14:47:04] New sockets detected:
+[2025-12-11 14:52:20] === Monitor run start ===
+[2025-12-11 14:52:20] New sockets detected:
+[2025-12-11 14:57:28] === Monitor run start ===
+[2025-12-11 14:57:28] New sockets detected:
+[2025-12-11 15:03:01] === Monitor run start ===
+[2025-12-11 15:03:01] New sockets detected:
+[2025-12-11 15:08:01] === Monitor run start ===
+[2025-12-11 15:08:01] New sockets detected:
+[2025-12-11 15:13:01] === Monitor run start ===
+[2025-12-11 15:13:01] New sockets detected:
+[2025-12-11 15:18:01] === Monitor run start ===
+[2025-12-11 15:18:02] New sockets detected:
+[2025-12-11 15:23:02] === Monitor run start ===
+[2025-12-11 15:23:02] New sockets detected:
+[2025-12-11 15:28:03] === Monitor run start ===
+[2025-12-11 15:28:04] New sockets detected:
+[2025-12-11 15:33:43] === Monitor run start ===
+[2025-12-11 15:33:44] New sockets detected:
+[2025-12-11 15:39:01] === Monitor run start ===
+[2025-12-11 15:39:02] New sockets detected:
+[2025-12-11 15:44:02] === Monitor run start ===
+[2025-12-11 15:44:02] New sockets detected:
+[2025-12-11 15:49:02] === Monitor run start ===
+[2025-12-11 15:49:02] New sockets detected:
+[2025-12-11 15:54:03] === Monitor run start ===
+[2025-12-11 15:54:03] New sockets detected:
+[2025-12-11 15:59:23] === Monitor run start ===
+[2025-12-11 15:59:24] New sockets detected:
+[2025-12-11 16:05:01] === Monitor run start ===
+[2025-12-11 16:05:01] New sockets detected:
+[2025-12-11 16:10:01] === Monitor run start ===
+[2025-12-11 16:10:01] New sockets detected:
+[2025-12-11 16:15:01] === Monitor run start ===
+[2025-12-11 16:15:01] New sockets detected:
+[2025-12-11 16:20:01] === Monitor run start ===
+[2025-12-11 16:20:01] New sockets detected:
+[2025-12-11 16:25:02] === Monitor run start ===
+[2025-12-11 16:25:02] New sockets detected:
+[2025-12-11 16:30:02] === Monitor run start ===
+[2025-12-11 16:30:02] New sockets detected:
+[2025-12-11 16:35:03] === Monitor run start ===
+[2025-12-11 16:35:03] New sockets detected:
+[2025-12-11 16:40:13] === Monitor run start ===
+[2025-12-11 16:40:13] New sockets detected:
+[2025-12-11 16:46:01] === Monitor run start ===
+[2025-12-11 16:46:02] New sockets detected:
+[2025-12-11 16:51:03] === Monitor run start ===
+[2025-12-11 16:51:03] New sockets detected:
+[2025-12-11 16:56:33] === Monitor run start ===
+[2025-12-11 16:56:33] New sockets detected:
+[2025-12-11 17:02:01] === Monitor run start ===
+[2025-12-11 17:02:01] New sockets detected:
+[2025-12-11 17:07:02] === Monitor run start ===
+[2025-12-11 17:07:02] New sockets detected:
+[2025-12-11 17:12:02] === Monitor run start ===
+[2025-12-11 17:12:02] New sockets detected:
+[2025-12-11 17:17:03] === Monitor run start ===
+[2025-12-11 17:17:03] New sockets detected:
+[2025-12-11 17:22:13] === Monitor run start ===
+[2025-12-11 17:22:13] New sockets detected:
+[2025-12-11 17:28:01] === Monitor run start ===
+[2025-12-11 17:28:01] New sockets detected:
+[2025-12-11 17:33:02] === Monitor run start ===
+[2025-12-11 17:33:02] New sockets detected:
+[2025-12-11 17:38:03] === Monitor run start ===
+[2025-12-11 17:38:03] New sockets detected:
+[2025-12-11 17:43:13] === Monitor run start ===
+[2025-12-11 17:43:14] New sockets detected:
+[2025-12-11 17:49:01] === Monitor run start ===
+[2025-12-11 17:49:01] New sockets detected:
+[2025-12-11 17:54:02] === Monitor run start ===
+[2025-12-11 17:54:02] New sockets detected:
+[2025-12-11 17:59:03] === Monitor run start ===
+[2025-12-11 17:59:03] New sockets detected:
+[2025-12-12 00:25:57] === Monitor run start ===
+[2025-12-12 00:25:57] New sockets detected:
+[2025-12-12 00:31:01] === Monitor run start ===
+[2025-12-12 00:31:01] New sockets detected:
+[2025-12-12 00:36:01] === Monitor run start ===
+[2025-12-12 00:36:01] New sockets detected:
+[2025-12-12 00:41:01] === Monitor run start ===
+[2025-12-12 00:41:01] New sockets detected:
+[2025-12-12 00:46:01] === Monitor run start ===
+[2025-12-12 00:46:01] New sockets detected:
+[2025-12-12 00:51:01] === Monitor run start ===
+[2025-12-12 00:51:01] New sockets detected:
+[2025-12-12 00:56:41] === Monitor run start ===
+[2025-12-12 00:56:41] New sockets detected:
+[2025-12-12 01:01:51] === Monitor run start ===
+[2025-12-12 01:01:51] New sockets detected:
+[2025-12-12 01:06:59] === Monitor run start ===
+[2025-12-12 01:06:59] New sockets detected:
+[2025-12-12 01:12:01] === Monitor run start ===
+[2025-12-12 01:12:01] New sockets detected:
+[2025-12-12 01:17:01] === Monitor run start ===
+[2025-12-12 01:17:01] New sockets detected:
+[2025-12-12 01:22:01] === Monitor run start ===
+[2025-12-12 01:22:01] New sockets detected:
+[2025-12-12 01:27:02] === Monitor run start ===
+[2025-12-12 01:27:02] New sockets detected:
+[2025-12-12 01:32:02] === Monitor run start ===
+[2025-12-12 01:32:02] New sockets detected:
+[2025-12-12 01:37:31] === Monitor run start ===
+[2025-12-12 01:37:31] New sockets detected:
+[2025-12-12 01:43:01] === Monitor run start ===
+[2025-12-12 01:43:01] New sockets detected:
+[2025-12-12 01:48:01] === Monitor run start ===
+[2025-12-12 01:48:02] New sockets detected:
+[2025-12-12 01:53:02] === Monitor run start ===
+[2025-12-12 01:53:02] New sockets detected:
+[2025-12-12 01:58:31] === Monitor run start ===
+[2025-12-12 01:58:31] New sockets detected:
+[2025-12-12 02:03:41] === Monitor run start ===
+[2025-12-12 02:03:42] New sockets detected:
+[2025-12-12 02:08:42] === Monitor run start ===
+[2025-12-12 02:08:42] New sockets detected:
+[2025-12-12 02:13:42] === Monitor run start ===
+[2025-12-12 02:13:42] New sockets detected:
+[2025-12-12 02:18:59] === Monitor run start ===
+[2025-12-12 02:18:59] New sockets detected:
+[2025-12-12 02:24:01] === Monitor run start ===
+[2025-12-12 02:24:01] New sockets detected:
+[2025-12-12 02:29:01] === Monitor run start ===
+[2025-12-12 02:29:01] New sockets detected:
+[2025-12-12 02:34:01] === Monitor run start ===
+[2025-12-12 02:34:01] New sockets detected:
+[2025-12-12 02:39:01] === Monitor run start ===
+[2025-12-12 02:39:01] New sockets detected:
+[2025-12-12 02:44:02] === Monitor run start ===
+[2025-12-12 02:44:02] New sockets detected:
+[2025-12-12 02:49:02] === Monitor run start ===
+[2025-12-12 02:49:02] New sockets detected:
+[2025-12-12 02:54:23] === Monitor run start ===
+[2025-12-12 02:54:23] New sockets detected:
+[2025-12-12 02:59:26] === Monitor run start ===
+[2025-12-12 02:59:26] New sockets detected:
+[2025-12-12 03:04:29] === Monitor run start ===
+[2025-12-12 03:04:29] New sockets detected:
+[2025-12-12 03:09:41] === Monitor run start ===
+[2025-12-12 03:09:41] New sockets detected:
+[2025-12-12 03:15:01] === Monitor run start ===
+[2025-12-12 03:15:01] New sockets detected:
+[2025-12-12 03:20:11] === Monitor run start ===
+[2025-12-12 03:20:11] New sockets detected:
+[2025-12-12 03:26:01] === Monitor run start ===
+[2025-12-12 03:26:01] New sockets detected:
+[2025-12-12 03:31:01] === Monitor run start ===
+[2025-12-12 03:31:01] New sockets detected:
+[2025-12-12 03:36:01] === Monitor run start ===
+[2025-12-12 03:36:01] New sockets detected:
+[2025-12-12 03:41:01] === Monitor run start ===
+[2025-12-12 03:41:02] New sockets detected:
+[2025-12-12 03:46:29] === Monitor run start ===
+[2025-12-12 03:46:29] New sockets detected:
+[2025-12-12 03:51:41] === Monitor run start ===
+[2025-12-12 03:51:41] New sockets detected:
+[2025-12-12 03:56:51] === Monitor run start ===
+[2025-12-12 03:56:51] New sockets detected:
+[2025-12-12 04:02:01] === Monitor run start ===
+[2025-12-12 04:02:01] New sockets detected:
+[2025-12-12 04:07:19] === Monitor run start ===
+[2025-12-12 04:07:19] New sockets detected:
+[2025-12-12 04:12:39] === Monitor run start ===
+[2025-12-12 04:12:39] New sockets detected:
+[2025-12-12 04:17:56] === Monitor run start ===
+[2025-12-12 04:17:56] New sockets detected:
+[2025-12-12 04:23:01] === Monitor run start ===
+[2025-12-12 04:23:02] New sockets detected:
+[2025-12-12 04:28:35] === Monitor run start ===
+[2025-12-12 04:28:36] New sockets detected:
+[2025-12-12 04:34:01] === Monitor run start ===
+[2025-12-12 04:34:01] New sockets detected:
+[2025-12-12 04:39:02] === Monitor run start ===
+[2025-12-12 04:39:02] New sockets detected:
+[2025-12-12 04:44:03] === Monitor run start ===
+[2025-12-12 04:44:03] New sockets detected:
+[2025-12-12 04:49:30] === Monitor run start ===
+[2025-12-12 04:49:30] New sockets detected:
+[2025-12-12 12:36:30] === Monitor run start ===
+[2025-12-12 12:36:30] New sockets detected:
+[2025-12-12 12:42:01] === Monitor run start ===
+[2025-12-12 12:42:01] New sockets detected:
+[2025-12-12 12:47:13] === Monitor run start ===
+[2025-12-12 12:47:13] New sockets detected:
+[2025-12-12 12:52:23] === Monitor run start ===
+[2025-12-12 12:55:19] === Monitor run end ===
+[2025-12-12 12:57:50] === Monitor run start ===
+[2025-12-12 12:57:58] === Monitor run end ===
+[2025-12-12 13:03:01] === Monitor run start ===
+[2025-12-12 13:03:35] === Monitor run end ===
+[2025-12-12 13:08:01] === Monitor run start ===
+[2025-12-12 13:08:01] New sockets detected:
+[2025-12-12 13:14:14] === Monitor run start ===
+[2025-12-12 13:14:15] New sockets detected
+udp   UNCONN 0      0                               0.0.0.0:52096      0.0.0.0:*    users:(("firefox-esr",pid=2307,fd=172))                                                                                                                                                                                        
+udp   UNCONN 0      0                               0.0.0.0:57001      0.0.0.0:*    users:(("firefox-esr",pid=2307,fd=173))                                                                                                                                                                                        
+udp   UNCONN 0      0                               0.0.0.0:59847      0.0.0.0:*    users:(("firefox-esr",pid=2307,fd=168))                                                                                                                                                                                        
+[2025-12-12 13:14:38] === Monitor run end ===
+[2025-12-12 13:15:06] === Monitor run start ===
+[2025-12-12 13:15:06] New sockets detected
+udp   UNCONN 0      0                               0.0.0.0:44934      0.0.0.0:*    users:(("firefox-esr",pid=2307,fd=155))                                                                                                                                                                                        
+udp   UNCONN 0      0                               0.0.0.0:55696      0.0.0.0:*    users:(("firefox-esr",pid=2307,fd=168))                                                                                                                                                                                        
+[2025-12-12 13:15:06] ALERT: new-socket - udp   UNCONN 0      0                               0.0.0.0:44934      0.0.0.0:*    users:(("firefox-esr",pid=2307,fd=155))                                                                                                                                                                                        
+udp   UNCONN 0      0                               0.0.0.0:55696      0.0.0.0:*    users:(("firefox-esr",pid=2307,fd=168))                                                                                                                                                                                        
+[2025-12-12 13:15:09] === Monitor run end ===
+[2025-12-12 13:19:23] === Monitor run start ===
+[2025-12-12 13:21:00] === Monitor run end ===
+[2025-12-12 13:25:02] === Monitor run start ===
+[2025-12-12 13:25:02] New sockets detected
+udp   UNCONN 0      0                               0.0.0.0:41048      0.0.0.0:*    users:(("firefox-esr",pid=2307,fd=166))                                                                                                                                                                                        
+udp   UNCONN 0      0                               0.0.0.0:49065      0.0.0.0:*    users:(("firefox-esr",pid=2307,fd=172))                                                                                                                                                                                        
+udp   UNCONN 0      0                               0.0.0.0:58922      0.0.0.0:*    users:(("firefox-esr",pid=2307,fd=168))                                                                                                                                                                                        
+[2025-12-12 13:25:02] ALERT: new-socket - udp   UNCONN 0      0                               0.0.0.0:41048      0.0.0.0:*    users:(("firefox-esr",pid=2307,fd=166))                                                                                                                                                                                        
+udp   UNCONN 0      0                               0.0.0.0:49065      0.0.0.0:*    users:(("firefox-esr",pid=2307,fd=172))                                                                                                                                                                                        
+udp   UNCONN 0      0                               0.0.0.0:58922      0.0.0.0:*    users:(("firefox-esr",pid=2307,fd=168))                                                                                                                                                                                        
+[2025-12-12 13:26:52] === Monitor run end ===
