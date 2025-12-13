@@ -33,16 +33,10 @@ server-sec-monitoring/
 ├── baseline/
 │   ├── ports.list
 │   ├── processes.list
-│   ├── users.list
-│   ├── passwd.snapshot
-│   └── baseline.sha256
+│   ├── users.list 
 │
 ├── log/
 │   ├── devops_monitor.log
-│   ├── processes.snapshot
-│   ├── sockets.snapshot
-│   ├── users.snapshot
-│   └── suspicious_pids.txt
 │
 ├── scripts/
     ├── helpers.sh
