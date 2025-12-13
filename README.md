@@ -45,16 +45,16 @@ server-sec-monitoring/
 │   └── suspicious_pids.txt
 │
 ├── scripts/
-│   ├── helpers.sh
-│   ├── monitor.sh
-│   ├── check_port.sh
-│   ├── check_process.sh
-│   ├── check_users.sh
-│   ├── firewall_block.sh
-│   ├── cleanup.sh
-│   └── alert.sh
-│
-└── crontab.root
+    ├── helpers.sh
+    ├── monitor.sh
+    ├── check_port.sh
+    ├── check_process.sh
+    ├── check_users.sh
+    ├── firewall_block.sh
+    ├── cleanup.sh
+    └── alert.sh
+
+
 ```
 ## ⚙️ Features
 
